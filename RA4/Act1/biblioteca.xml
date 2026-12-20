@@ -8,12 +8,12 @@
 <biblioteca nom="Biblioteca Institut TIC de Barcelona">
   <llibre disponible="sí">
     <isbn>978-84-233-5033-4</isbn>
-    <titol>La plaça del Dimant</titol>
+    <titol>La plaça del Diamant</titol>
     <autors>
       <autor>Mercè Rodoreda</autor>
     </autors>
     <any>1962</any>
-    <genere>Novela</genere>
+    <genere>Novel·la</genere>
     <preu moneda="EUR">12.50</preu>
   </llibre>
   <llibre disponible="no">
@@ -29,7 +29,7 @@
   </llibre>
   <llibre disponible="sí">
     <isbn>978-84-9759-123-4</isbn>
-    <titol>Mecaoscrit del segon origen</titol>
+    <titol>Mecanoscrit del segon origen</titol>
     <autors>
       <autor>Manuel de Pedrolo</autor>
     </autors>
